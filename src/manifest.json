@@ -1,0 +1,19 @@
+{
+  "name": "每日救赎",
+  "appid": "",
+  "description": "每日救赎 - 自律打卡小程序",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  },
+  "uniStatistics": {
+    "enable": false
+  },
+  "vueVersion": "3"
+}
